@@ -1,0 +1,25 @@
+﻿Analyzing multiservices-front...                                
+
+warning - 'avoid_returning_null_for_future' was removed in Dart '3.3.0' Try removing the reference to 'avoid_returning_null_for_future' - analysis_options.yaml:22:5 - removed_lint
+warning - 'super_goes_last' was removed in Dart '3.0.0' Try removing the reference to 'super_goes_last' - analysis_options.yaml:56:5 - removed_lint
+warning - The lint rule 'use_if_null_to_convert_nulls_to_bools' is deprecated and shouldn't be enabled. Try removing 'use_if_null_to_convert_nulls_to_bools' - analysis_options.yaml:67:5 - deprecated_lint
+   info - Missing an 'await' for the 'Future' computed by this expression. Try adding an 'await' or wrapping the expression with 'unawaited' - lib\blocs\auth\auth_bloc.dart:99:31 - unawaited_futures
+   info - The prefix 'IO' isn't a lower_case_with_underscores identifier. Try changing the prefix to follow the lower_case_with_underscores style - lib\core\network\socket_service.dart:1:60 - library_prefixes
+   info - Missing an 'await' for the 'Future' computed by this expression. Try adding an 'await' or wrapping the expression with 'unawaited' - lib\pages\demandes\mes_demandes_page.dart:262:53 - unawaited_futures
+   info - Missing an 'await' for the 'Future' computed by this expression. Try adding an 'await' or wrapping the expression with 'unawaited' - lib\pages\demandes\mes_demandes_page.dart:318:53 - unawaited_futures
+   info - Missing an 'await' for the 'Future' computed by this expression. Try adding an 'await' or wrapping the expression with 'unawaited' - lib\pages\demandes\suivi_mission_page.dart:223:33 - unawaited_futures
+   info - Missing an 'await' for the 'Future' computed by this expression. Try adding an 'await' or wrapping the expression with 'unawaited' - lib\pages\demandes\suivi_mission_page.dart:248:33 - unawaited_futures
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\pages\document_upload_page.dart:272:23 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\pages\document_upload_page.dart:286:23 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code. Try using a logging framework - lib\repositories\demande_repository.dart:95:7 - avoid_print
+   info - Don't invoke 'print' in production code. Try using a logging framework - lib\repositories\demande_repository.dart:96:7 - avoid_print
+   info - Dependencies not sorted alphabetically. Try sorting the dependencies alphabetically (A to Z) - pubspec.yaml:15:3 - sort_pub_dependencies
+   info - Dependencies not sorted alphabetically. Try sorting the dependencies alphabetically (A to Z) - pubspec.yaml:34:3 - sort_pub_dependencies
+
+flutter : 15 issues found. (ran in 1.9s)
+Au caractère Ligne:15 : 1733
++ ... M = 'dumb'; flutter analyze > c:\Users\khemakhem\Desktop\multiservice ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (15 issues found. (ran in 1.9s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

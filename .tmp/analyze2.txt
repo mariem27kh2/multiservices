@@ -1,0 +1,12 @@
+﻿Analyzing multiservices-front...                                
+
+   info - Dependencies not sorted alphabetically. Try sorting the dependencies alphabetically (A to Z) - pubspec.yaml:15:3 - sort_pub_dependencies
+   info - Dependencies not sorted alphabetically. Try sorting the dependencies alphabetically (A to Z) - pubspec.yaml:34:3 - sort_pub_dependencies
+
+flutter : 2 issues found. (ran in 1.7s)
+Au caractère Ligne:15 : 1733
++ ... M = 'dumb'; flutter analyze > c:\Users\khemakhem\Desktop\multiservice ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2 issues found. (ran in 1.7s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
